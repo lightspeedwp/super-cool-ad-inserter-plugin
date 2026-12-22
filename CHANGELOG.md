@@ -1,3 +1,11 @@
+## [0.7.3](https://github.com/lightspeedwp/super-cool-ad-inserter-plugin/compare/v0.7.2...v0.7.3) (2026-12-22)
+
+
+### Maintenance
+
+* Refresh dev dependencies: `newspack-scripts` 5.13.0, Composer dev tooling (PHPUnit 9.6.39, PHPCSUtils 1.2.3+, PHP_CodeSniffer 3.13.6+, WPCS 3.4.1+, PHPCSExtra) and add npm `overrides` for vulnerable transitive packages.
+* Remove obsolete GitHub Actions workflows: `main.yml` (its action no longer exists) and `auto-merge.yml` (Dependabot was removed in favour of Renovate).
+
 ## [0.7.2](https://github.com/Automattic/super-cool-ad-inserter-plugin/compare/v0.7.1...v0.7.2) (2024-08-13)
 
 
